@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0011-container-with-most-water) |
+| [0018-4sum](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0018-4sum) |
 | [0035-search-insert-position](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0035-search-insert-position) |
 | [0064-minimum-path-sum](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0064-minimum-path-sum) |
 | [0088-merge-sorted-array](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0088-merge-sorted-array) |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0011-container-with-most-water) |
+| [0018-4sum](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0018-4sum) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0283-move-zeroes) |
@@ -40,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0018-4sum](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0018-4sum) |
 | [0088-merge-sorted-array](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0088-merge-sorted-array) |
 | [0905-sort-array-by-parity](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0905-sort-array-by-parity) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/2567-minimum-score-by-changing-two-elements) |
