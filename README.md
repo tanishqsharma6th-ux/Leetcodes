@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0011-container-with-most-water) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0088-merge-sorted-array) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0844-backspace-string-compare](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0844-backspace-string-compare) |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0005-longest-palindromic-substring) |
 | [0064-minimum-path-sum](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0070-climbing-stairs) |
 ## Memoization
@@ -158,4 +161,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0104-maximum-depth-of-binary-tree) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
