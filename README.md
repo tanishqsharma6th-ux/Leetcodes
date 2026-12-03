@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0009-palindrome-number) |
+| [0012-integer-to-roman](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0012-integer-to-roman) |
 | [0070-climbing-stairs](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0070-climbing-stairs) |
 ## Sorting
 |  |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0005-longest-palindromic-substring) |
+| [0012-integer-to-roman](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0012-integer-to-roman) |
 | [0020-valid-parentheses](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0844-backspace-string-compare](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0844-backspace-string-compare) |
@@ -122,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0012-integer-to-roman](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0012-integer-to-roman) |
 | [0496-next-greater-element-i](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0496-next-greater-element-i) |
 ## Monotonic Stack
 |  |
