@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0011-container-with-most-water) |
 | [0018-4sum](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0018-4sum) |
 | [0035-search-insert-position](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0035-search-insert-position) |
+| [0040-combination-sum-ii](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0040-combination-sum-ii) |
 | [0064-minimum-path-sum](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0064-minimum-path-sum) |
 | [0088-merge-sorted-array](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0283-move-zeroes) |
@@ -174,4 +175,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0005-longest-palindromic-substring) |
+## Backtracking
+|  |
+| ------- |
+| [0040-combination-sum-ii](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0040-combination-sum-ii) |
 <!---LeetCode Topics End-->
