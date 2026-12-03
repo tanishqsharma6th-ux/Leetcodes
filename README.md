@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0090-subsets-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0118-pascals-triangle](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0118-pascals-triangle) |
 | [0283-move-zeroes](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0283-move-zeroes) |
 | [0496-next-greater-element-i](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0682-baseball-game) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0072-edit-distance) |
+| [0118-pascals-triangle](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0118-pascals-triangle) |
 ## Memoization
 |  |
 | ------- |
