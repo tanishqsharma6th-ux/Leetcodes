@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0012-integer-to-roman) |
 | [0020-valid-parentheses](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0038-count-and-say](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0038-count-and-say) |
 | [0844-backspace-string-compare](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2390-removing-stars-from-a-string](https://github.com/tanishqsharma6th-ux/Leetcodes/tree/master/2390-removing-stars-from-a-string) |
